@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — GPS Coords Cam</title>
+  <meta name="description" content="Privacy Policy for GPS Coords Cam (com.softguide.gpscoordcam) developed by SoftGuide." />
+  <meta name="theme-color" content="#060A13" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --canvas: #060a13;
+      --bg: #0f172a;
+      --surface: #192134;
+      --primary-bright: #f97316;
+      --gps: #10b981;
+      --fg: #ffffff;
+      --muted: #cbd5e1;
+      --subtle: #94a3b8;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--canvas);
+      color: var(--fg);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    a {
+      color: var(--primary-bright);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(6, 10, 19, 0.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 20px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--fg);
+      font-weight: 800;
+      font-size: 1rem;
+      text-decoration: none !important;
+    }
+
+    .brand-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      display: grid;
+      place-items: center;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .back-link {
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--subtle);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: var(--primary-bright);
+      color: #fff;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+    }
+
+    .meta-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: var(--gps);
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      color: var(--subtle);
+      font-size: 0.9rem;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      font-size: 1.18rem;
+      font-weight: 700;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      color: var(--fg);
+    }
+
+    p {
+      color: var(--muted);
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    ul {
+      margin: 8px 0 16px 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    strong {
+      color: var(--fg);
+    }
+
+    .policy-block {
+      display: none;
+    }
+
+    .policy-block.active {
+      display: block;
+    }
+
+    footer {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 20px 40px;
+      color: var(--subtle);
+      font-size: 0.86rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .doc-card {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </span>
+        <span>GPS Coords Cam</span>
+      </a>
+      <div class="nav-right">
+        <a href="index.html" class="back-link">Home</a>
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="id">ID</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ENGLISH VERSION (DEFAULT) -->
+    <article id="policy-en" class="doc-card policy-block active" lang="en">
+      <div class="meta-tag">com.softguide.gpscoordcam</div>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective Date: December 10, 2026 &bull; Developer: SoftGuide</p>
+
+      <p>
+        SoftGuide built the <strong>GPS Coords Cam</strong> mobile application (package name
+        <strong>com.softguide.gpscoordcam</strong>). This Privacy Policy explains how the app handles
+        your permissions, location data, and photos when you use our service.
+      </p>
+
+      <h2>1. Information We Do Not Collect</h2>
+      <p>
+        <strong>GPS Coords Cam</strong> is designed with a privacy-first, on-device architecture.
+        SoftGuide does <strong>not</strong> require user accounts, does <strong>not</strong> operate
+        backend servers to store your photos or GPS history, and does <strong>not</strong> sell,
+        rent, or trade your personal information to third parties.
+      </p>
+
+      <h2>2. Permissions We Request &amp; How They Are Used</h2>
+      <ul>
+        <li>
+          <strong>Camera (<code>CAMERA</code>):</strong> Used strictly to display the live viewfinder
+          and capture photos using your front or rear camera. Captured images stay on your device.
+        </li>
+        <li>
+          <strong>Location (<code>ACCESS_FINE_LOCATION</code> &amp; <code>ACCESS_COARSE_LOCATION</code>):</strong>
+          Accessed only while you are actively using the app to obtain realtime GPS coordinates,
+          center the live map preview, and look up the location name and street address for the photo
+          overlay. Location is never tracked in the background.
+        </li>
+        <li>
+          <strong>Internet (<code>INTERNET</code>):</strong> Used to fetch realtime map tiles from
+          OpenStreetMap and perform reverse geocoding (converting coordinates into readable addresses).
+        </li>
+        <li>
+          <strong>Local Storage / Photo Gallery:</strong> Used only when you explicitly tap
+          <strong>Save</strong> to store the final stamped photo into your device gallery (using
+          Android Scoped Storage / MediaStore on Android 10–16, and legacy storage permission only on
+          Android 9 and below).
+        </li>
+      </ul>
+
+      <h2>3. Local App Settings</h2>
+      <p>
+        Your preferences — such as selected language, gridline state, shutter timer, aspect ratio,
+        overlay orientation, visible overlay fields, and custom overlay title — are stored locally on
+        your device using Android <code>SharedPreferences</code>. You can clear them anytime by
+        clearing app data or uninstalling the app.
+      </p>
+
+      <h2>4. Sharing Photos to Third-Party Apps</h2>
+      <p>
+        When you tap <strong>Share</strong> (e.g., to WhatsApp or social media), the app passes the
+        rendered image to the Android system share sheet so you can choose where to send it. Any data
+        shared through third-party apps is governed by those apps' respective privacy policies.
+      </p>
+
+      <h2>5. Third-Party Services</h2>
+      <p>
+        To display realtime map tiles and resolve street addresses from GPS coordinates, the app
+        communicates with:
+      </p>
+      <ul>
+        <li>
+          <strong>OpenStreetMap Tile Service:</strong> Requests map tiles based on your current
+          coordinates. See the
+          <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener noreferrer">OpenStreetMap Foundation Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Platform Geocoding Service (Android / Google Play Services):</strong> Converts GPS
+          coordinates into a human-readable location name and address.
+        </li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        GPS Coords Cam does not knowingly collect personally identifiable information from children
+        under 13 years of age.
+      </p>
+
+      <h2>7. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect improvements or legal
+        requirements. Any changes will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have any questions or suggestions regarding this Privacy Policy, please contact us at
+        <a href="mailto:support@softguide.app">support@softguide.app</a>.
+      </p>
+    </article>
+
+    <!-- INDONESIAN VERSION -->
+    <article id="policy-id" class="doc-card policy-block" lang="id">
+      <div class="meta-tag">com.softguide.gpscoordcam</div>
+      <h1>Kebijakan Privasi</h1>
+      <p class="updated">Berlaku sejak: 10 Desember 2026 &bull; Pengembang: SoftGuide</p>
+
+      <p>
+        SoftGuide mengembangkan aplikasi mobile <strong>GPS Coords Cam</strong> (package name
+        <strong>com.softguide.gpscoordcam</strong>). Kebijakan Privasi ini menjelaskan bagaimana
+        aplikasi menangani izin perangkat, data lokasi, dan foto saat Anda menggunakan layanan kami.
+      </p>
+
+      <h2>1. Informasi yang Tidak Kami Kumpulkan</h2>
+      <p>
+        <strong>GPS Coords Cam</strong> dirancang dengan pendekatan <em>privacy-first</em> langsung di
+        perangkat Anda. SoftGuide <strong>tidak</strong> mewajibkan pembuatan akun,
+        <strong>tidak</strong> mengunggah atau menyimpan foto maupun riwayat GPS Anda di server kami,
+        dan <strong>tidak</strong> menjual atau membagikan data pribadi Anda kepada pihak ketiga.
+      </p>
+
+      <h2>2. Izin yang Diminta &amp; Penggunaannya</h2>
+      <ul>
+        <li>
+          <strong>Kamera (<code>CAMERA</code>):</strong> Digunakan semata-mata untuk menampilkan
+          pratinjau kamera dan mengambil foto menggunakan kamera depan maupun belakang. Foto tetap
+          berada di perangkat Anda.
+        </li>
+        <li>
+          <strong>Lokasi (<code>ACCESS_FINE_LOCATION</code> &amp; <code>ACCESS_COARSE_LOCATION</code>):</strong>
+          Diakses hanya saat aplikasi sedang digunakan untuk mendapatkan koordinat GPS realtime,
+          menampilkan peta lokasi, serta mencari nama lokasi dan alamat lengkap untuk overlay foto.
+          Aplikasi tidak melacak lokasi di latar belakang.
+        </li>
+        <li>
+          <strong>Internet (<code>INTERNET</code>):</strong> Digunakan untuk memuat ubin peta
+          realtime dari OpenStreetMap dan melakukan reverse geocoding (mengubah koordinat menjadi
+          alamat).
+        </li>
+        <li>
+          <strong>Penyimpanan Lokal / Galeri:</strong> Digunakan hanya saat Anda menekan tombol
+          <strong>Simpan</strong> untuk menyimpan foto hasil overlay ke galeri perangkat (menggunakan
+          Android Scoped Storage / MediaStore pada Android 10–16).
+        </li>
+      </ul>
+
+      <h2>3. Pengaturan Lokal Aplikasi</h2>
+      <p>
+        Preferensi Anda — seperti bahasa, gridline 3x3, timer shutter, rasio aspek, orientasi
+        overlay, data overlay yang ditampilkan, dan judul overlay kustom — disimpan secara lokal di
+        perangkat menggunakan <code>SharedPreferences</code> dan dapat dihapus kapan saja dengan
+        menghapus data aplikasi atau mencopot pemasangan aplikasi.
+      </p>
+
+      <h2>4. Berbagi Foto ke Aplikasi Pihak Ketiga</h2>
+      <p>
+        Saat Anda menekan tombol <strong>Bagikan</strong> (misalnya ke WhatsApp atau media sosial),
+        aplikasi meneruskan gambar ke menu berbagi bawaan Android. Data yang Anda kirimkan melalui
+        aplikasi pihak ketiga tunduk pada kebijakan privasi masing-masing aplikasi tersebut.
+      </p>
+
+      <h2>5. Layanan Pihak Ketiga</h2>
+      <ul>
+        <li>
+          <strong>OpenStreetMap Tile Service:</strong> Digunakan untuk memuat gambar peta berdasarkan
+          koordinat Anda. Lihat
+          <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi OpenStreetMap Foundation</a>.
+        </li>
+        <li>
+          <strong>Layanan Geocoding Perangkat (Android / Google Play Services):</strong> Digunakan
+          untuk mengubah koordinat GPS menjadi nama tempat dan alamat lengkap.
+        </li>
+      </ul>
+
+      <h2>6. Privasi Anak</h2>
+      <p>
+        GPS Coords Cam tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak di bawah
+        usia 13 tahun.
+      </p>
+
+      <h2>7. Perubahan Kebijakan Privasi</h2>
+      <p>
+        Kami dapat memperbarui Kebijakan Privasi ini sewaktu-waktu. Setiap perubahan akan ditampilkan
+        pada halaman ini dengan tanggal berlaku yang diperbarui.
+      </p>
+
+      <h2>8. Hubungi Kami</h2>
+      <p>
+        Jika Anda memiliki pertanyaan mengenai Kebijakan Privasi ini, silakan hubungi kami melalui
+        email di <a href="mailto:support@softguide.app">support@softguide.app</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <span>&copy; <span id="year">2026</span> SoftGuide — GPS Coords Cam</span>
+    <a href="index.html">&larr; Back to Home</a>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.querySelectorAll('.lang-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.documentElement.lang = lang;
+        document.querySelectorAll('.lang-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        document.getElementById('policy-en').classList.toggle('active', lang === 'en');
+        document.getElementById('policy-id').classList.toggle('active', lang === 'id');
+      });
+    });
+  </script>
+</body>
+</html>
